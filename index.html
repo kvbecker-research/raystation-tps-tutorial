@@ -603,12 +603,12 @@ table.gtbl input.gbad { border-color: var(--u-bg); background: color-mix(in srgb
       <li>A calculation point is a defined location in a patient or phantom where the radiation dose is precisely computed. It serves as a reference for verifying accurate, consistent dose delivery during treatment planning, QA and evaluation.</li>
       <li>A calculation point:
         <ul>
-          <li>May coincide with the isocenter</li>
+          <li>May coincide with the isocenter.</li>
           <li>May be placed manually, for example:
             <ul>
-              <li>At the center of the target volume (PTV), to verify the prescribed dose is delivered</li>
-              <li>On a specific anatomical structure (for example, the spinal cord)</li>
-              <li>In regions with shallow dose gradients (for example, within wedge fields) or homogeneous tissue, to reduce sensitivity to large dose variations or tissue heterogeneities</li>
+              <li>At the center of the target volume (PTV), to verify the prescribed dose is delivered.</li>
+              <li>On a specific anatomical structure (for example, the spinal cord).</li>
+              <li>In regions with shallow dose gradients (for example, within wedge fields) or homogeneous tissue, to reduce sensitivity to large dose variations or tissue heterogeneities.</li>
             </ul>
           </li>
         </ul>
@@ -636,11 +636,11 @@ table.gtbl input.gbad { border-color: var(--u-bg); background: color-mix(in srgb
       </li>
       <li>Attempts to standardize normalization have been made, but it remains a complex and sometimes confusing topic. According to <b>ICRU Report 29</b>, when choosing a normalization point, planners should:
         <ul>
-          <li>choose a clearly defined, reproducible location</li>
-          <li>prefer a region with a homogeneous dose distribution</li>
-          <li>select a point where dose can be measured accurately</li>
-          <li>normalize to the plan's isocenter when possible</li>
-          <li>aim to limit dose variation to ±10% across the treatment volume</li>
+          <li>Choose a clearly defined, reproducible location.</li>
+          <li>Prefer a region with a homogeneous dose distribution.</li>
+          <li>Select a point where dose can be measured accurately.</li>
+          <li>Normalize to the plan's isocenter when possible.</li>
+          <li>Aim to limit dose variation to ±10% across the treatment volume.</li>
         </ul>
       </li>
     </ul>
@@ -729,12 +729,12 @@ table.gtbl input.gbad { border-color: var(--u-bg); background: color-mix(in srgb
       <li>Parallel opposed fields may be used for whole brain, mediastinal and other simple treatment sites.</li>
       <li>Features of parallel opposed fields:
         <ul>
-          <li>more homogeneous dose distribution than a single field</li>
-          <li>lower isodose levels spread laterally while higher isodose levels narrow in the center, giving an "hourglass" shape</li>
-          <li>minimum dose along the beam axis is at the phantom midline</li>
-          <li>depth of maximum dose increases with increased energy</li>
-          <li>skin sparing increases with increased energy</li>
-          <li>tissue homogeneity increases with increased energy</li>
+          <li>More homogeneous dose distribution than a single field.</li>
+          <li>Lower isodose levels spread laterally while higher isodose levels narrow in the center, giving an "hourglass" shape.</li>
+          <li>Minimum dose along the beam axis is at the phantom midline.</li>
+          <li>Depth of maximum dose increases with increased energy.</li>
+          <li>Skin sparing increases with increased energy.</li>
+          <li>Tissue homogeneity increases with increased energy.</li>
         </ul>
       </li>
     </ul>
@@ -763,8 +763,8 @@ table.gtbl input.gbad { border-color: var(--u-bg); background: color-mix(in srgb
       <li><b>Dose reduction beyond:</b> on the far side of the high-density material, the dose is generally <b>reduced</b> due to significant <b>attenuation of the primary beam</b>. This depends on energy; see the TG-63 figure in the notebook for details.</li>
       <li>At higher photon energies (<span class="v">&gt;10 MV</span>), more complexities occur:
         <ul>
-          <li>contaminant <b>neutrons</b> are produced in interactions with the high-Z material</li>
-          <li>these can cause localized dose increases, adding uncertainty to dose prediction</li>
+          <li>Contaminant <b>neutrons</b> are produced in interactions with the high-Z material.</li>
+          <li>These can cause localized dose increases, adding uncertainty to dose prediction.</li>
         </ul>
       </li>
     </ul>
@@ -1312,11 +1312,11 @@ table.gtbl input.gbad { border-color: var(--u-bg); background: color-mix(in srgb
       <li>Some beam angles are ruled out because critical OARs lie in the path.</li>
       <li>Important aspects:
         <ul>
-          <li>using fields of appropriate size</li>
-          <li>selecting appropriate beam angles</li>
-          <li>adjusting beam weighting</li>
-          <li>using an appropriate beam energy</li>
-          <li>using appropriate beam modifiers</li>
+          <li>Using fields of appropriate size.</li>
+          <li>Selecting appropriate beam angles.</li>
+          <li>Adjusting beam weighting.</li>
+          <li>Using an appropriate beam energy.</li>
+          <li>Using appropriate beam modifiers.</li>
         </ul>
       </li>
       <li>Example figure: <a href="https://www.researchgate.net/figure/Margin-vs-technique-Wedges-were-used-for-the-3-field-plan-but-wedge-display-is-not_fig38_301293675" target="_blank" rel="noopener">"Margin vs technique" from <i>Modelling the effect of geometric uncertainties, clonogen distribution and IMRT interplay effect on tumour control probability</i> (ResearchGate) ↗</a></li>
@@ -1841,17 +1841,17 @@ table.gtbl input.gbad { border-color: var(--u-bg); background: color-mix(in srgb
       <div class="card">
         <h3>DCA advantages over VMAT</h3>
         <ul>
-          <li>Faster planning and simpler setup</li>
-          <li>High conformality for suitably shaped targets</li>
-          <li>Lower risk of geometric miss, since MLCs don't cross the target</li>
+          <li>Faster planning and simpler setup.</li>
+          <li>High conformality for suitably shaped targets.</li>
+          <li>Lower risk of geometric miss, since MLCs don't cross the target.</li>
         </ul>
       </div>
       <div class="card">
         <h3>DCA limitations compared with VMAT</h3>
         <ul>
-          <li>Less flexibility in sparing nearby critical structures</li>
-          <li>RayStation doesn't support avoidance structures for DCA</li>
-          <li>Static fields can't be combined with DCA beams in the same beam set</li>
+          <li>Less flexibility in sparing nearby critical structures.</li>
+          <li>RayStation doesn't support avoidance structures for DCA.</li>
+          <li>Static fields can't be combined with DCA beams in the same beam set.</li>
         </ul>
       </div>
     </div>
@@ -2356,10 +2356,10 @@ table.gtbl input.gbad { border-color: var(--u-bg); background: color-mix(in srgb
       <div class="card">
         <h3>DCA works best for</h3>
         <ul>
-          <li>palliative cases</li>
-          <li>bony metastases</li>
-          <li>simple, compact, round or centrally located targets</li>
-          <li>situations where a simpler 3D conformal approach is appropriate</li>
+          <li>Palliative cases.</li>
+          <li>Bony metastases.</li>
+          <li>Simple, compact, round or centrally located targets.</li>
+          <li>Situations where a simpler 3D conformal approach is appropriate.</li>
         </ul>
       </div>
       <div class="card">
@@ -2451,7 +2451,7 @@ table.gtbl input.gbad { border-color: var(--u-bg); background: color-mix(in srgb
         <thead><tr><th>Setting</th><th>Effect</th></tr></thead>
         <tbody>
           <tr><td><b>Outside</b> <span class="v">0</span></td><td>May give more uniformity and lower dose fall-off</td></tr>
-          <tr><td><b>Middle</b> <span class="v">0.5</span></td><td>Common default starting point. <b>Start here</b> unless told otherwise.</td></tr>
+          <tr><td><b>Middle</b> <span class="v">0.5</span></td><td>Common default starting point; <b>start here</b> unless told otherwise</td></tr>
           <tr><td><b>Inside</b> <span class="v">1</span></td><td>Smaller margin; may put the beam shoulder inside the PTV and often needs renormalization</td></tr>
         </tbody>
       </table>
